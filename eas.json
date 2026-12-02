@@ -1,0 +1,39 @@
+{
+  "cli": {
+    "version": ">= 7.6.0"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {},
+    "androidapk": {
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "ios": {
+      "distribution": "internal",
+      "releaseChannel": "default"
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "YOUR_APPLE_ID",
+        "ascAppId": "YOUR_APP_STORE_CONNECT_APP_ID",
+        "appleTeamId": "YOUR_APPLE_TEAM_ID"
+      }
+    },
+    "preview": {
+      "android": {
+        "serviceAccountKeyPath": "./path/to/your/service-account-key.json",
+        "track": "internal"
+      }
+    }
+  }
+}
